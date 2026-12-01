@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="InfoSafe: información científica y educativa para prevenir la desinformación sobre los efectos químicos de las sustancias psicoactivas.">
+<title>InfoSafe | Infórmate. Decide mejor.</title>
+<style>
+:root{--navy:#071b54;--blue:#0878d1;--cyan:#32d4ee;--purple:#7134c8;--green:#159b62;--yellow:#ffd43b;--ink:#10234a;--paper:#f4f9ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:linear-gradient(180deg,#dff7ff,#f7fbff 35%,#e8f4ff)}
+header{background:radial-gradient(circle at 80% 20%,#168bd9,#09215e 62%,#06143e);color:white;padding:28px 20px 48px;position:relative;overflow:hidden}
+header:before,header:after{content:"";position:absolute;border:2px solid #65eaff55;border-radius:50%;width:260px;height:260px;right:-60px;top:-120px}
+header:after{width:170px;height:170px;right:120px;top:140px}
+.nav{max-width:1180px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:15px;position:relative;z-index:2}
+.brand{font-weight:900;font-size:1.15rem;letter-spacing:.5px}.brand span{color:#45e2ff}
+nav{display:flex;flex-wrap:wrap;gap:8px}nav a{color:white;text-decoration:none;font-size:.86rem;padding:8px 10px;border-radius:20px;background:#ffffff16}nav a:hover{background:#ffffff35}
+.hero{max-width:1180px;margin:48px auto 0;display:grid;grid-template-columns:1.35fr .65fr;gap:25px;align-items:center;position:relative;z-index:1}
+.eyebrow{color:#8ef2ff;font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:.8rem}
+h1{font-size:clamp(2.8rem,7vw,5.6rem);line-height:.95;margin:12px 0;color:white;letter-spacing:-3px}h1 span{color:#42e1ff}
+.hero p{font-size:1.2rem;line-height:1.6;max-width:680px;color:#e6f6ff}
+.slogan{display:inline-block;background:var(--yellow);color:#14214b;padding:12px 18px;border-radius:30px;font-weight:900;transform:rotate(-2deg);margin-top:10px}
+.hero-art{font-size:8rem;text-align:center;filter:drop-shadow(0 12px 16px #0005)}
+main{max-width:1180px;margin:-22px auto 0;padding:0 18px 50px;position:relative;z-index:3}
+.section{background:white;border:1px solid #d9e9fa;border-radius:22px;padding:25px;margin:22px 0;box-shadow:0 10px 28px #153c7010}
+.section-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.num{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:white;font-weight:900;font-size:1.3rem;background:var(--blue);flex-shrink:0}
+h2{margin:0;font-size:1.55rem;color:var(--navy)}h3{margin:0 0 9px;color:var(--navy)}
+p{line-height:1.62;margin:8px 0}.muted{color:#5b6d88}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.card{background:#f1f8ff;border-radius:16px;padding:17px;border:1px solid #dcecff}
+.card .icon{font-size:2rem;margin-bottom:7px}.feature{display:flex;gap:12px;align-items:flex-start;margin:12px 0}.check{color:#0b9b62;font-size:1.35rem;font-weight:900}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{background:#eff8ff;border-radius:15px;padding:16px;text-align:center}.step b{display:block;color:var(--green);font-size:1.5rem;margin-bottom:6px}
+.chem{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.chem .card{background:#fff8e8;border-color:#ffe2a1}
+.stat-wrap{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.stats{width:100%;border-collapse:collapse;margin-top:8px}.stats th,.stats td{padding:10px;text-align:left;border-bottom:1px solid #dce8f5}.stats th{background:#e8f2ff}.stats td:last-child{text-align:right;font-weight:900;color:#0759a4}
+.note{background:#fff7d8;border-left:4px solid #f1bd20;padding:12px 14px;border-radius:8px;font-size:.9rem;color:#59491b;margin-top:12px}
+.impact{background:linear-gradient(135deg,#e9fff3,#effbff)}
+.callout{background:linear-gradient(110deg,#08215d,#075cae);color:white;border-radius:22px;padding:28px;text-align:center;margin-top:22px}.callout h2{color:#ffdf42;font-size:2rem}.callout p{font-size:1.1rem;color:#effaff}
+.benefits{display:grid;grid-template-columns:1fr 1fr;gap:10px}.benefit{background:#effaf4;border-radius:12px;padding:12px;font-weight:700}
+.quiz{background:#f3efff;border-color:#dfd1ff}.quiz button,.topbtn{border:0;border-radius:25px;padding:11px 17px;background:var(--purple);color:white;font-weight:800;cursor:pointer}.quiz button:hover,.topbtn:hover{filter:brightness(1.1)}
+#feedback{font-weight:700;margin-top:12px;min-height:24px}
+footer{background:#061844;color:#dceeff;text-align:center;padding:28px 18px}footer strong{color:#4ce4ff}
+@media(max-width:760px){.hero{grid-template-columns:1fr;margin-top:35px}.hero-art{font-size:5rem}.grid,.stat-wrap,.chem,.benefits{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}nav{display:none}.section{padding:19px}h2{font-size:1.3rem}}
+</style>
+</head>
+<body>
+<header id="inicio">
+  <div class="nav">
+    <div class="brand">🛡️ INFO<span>SAFE</span></div>
+    <nav>
+      <a href="#problema">Problema</a><a href="#solucion">Solución</a><a href="#ciencia">Ciencia</a><a href="#encuestas">Encuestas</a><a href="#beneficios">Beneficios</a>
+    </nav>
+  </div>
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Una solución digital para adolescentes</div>
+      <h1>Info<span>Safe</span></h1>
+      <p>Creé InfoSafe para compartir información clara y científica sobre los efectos de las sustancias psicoactivas y ayudar a prevenir la desinformación.</p>
+      <div class="slogan">Infórmate. Decide mejor.</div>
+    </div>
+    <div class="hero-art" aria-label="Escudo y cerebro">🛡️🧠</div>
+  </div>
+</header>
+<main>
+  <section class="section" id="problema">
+    <div class="section-head"><div class="num">1</div><h2>Mi problema fue...</h2></div>
+    <p>Me di cuenta de que muchos adolescentes encuentran información falsa o incompleta sobre las sustancias psicoactivas en las redes sociales, entre amigos o en internet. Esto puede causar confusión y llevar a tomar decisiones que ponen en riesgo la salud física y mental.</p>
+    <div class="grid">
+      <div class="card"><div class="icon">📱</div><h3>Información en redes</h3><p>En internet circulan mensajes que pueden exagerar, minimizar o distorsionar los riesgos.</p></div>
+      <div class="card"><div class="icon">❓</div><h3>Falta de orientación</h3><p>Cuando no se consulta información confiable, es más difícil reconocer los mitos y tomar decisiones responsables.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="solucion">
+    <div class="section-head"><div class="num" style="background:#159b62">2</div><h2>Mi solución tecnológica es...</h2></div>
+    <p><strong>Mi propuesta es InfoSafe</strong>, una página web interactiva donde los adolescentes pueden encontrar información científica sobre las sustancias psicoactivas. Quiero explicar estos temas con palabras sencillas y recursos educativos que ayuden a aprender y prevenir.</p>
+    <div class="grid">
+      <div class="card"><div class="icon">🌐</div><h3>Plataforma web</h3><p>Se puede consultar desde una computadora, tableta o celular con acceso a internet.</p></div>
+      <div class="card"><div class="icon">📚</div><h3>Aprendizaje sencillo</h3><p>Organiza la información en explicaciones breves, recursos visuales y actividades educativas.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="caracteristicas">
+    <div class="section-head"><div class="num" style="background:#7134c8">3</div><h2>¿Qué características tiene?</h2></div>
+    <div class="grid">
+      <div class="feature"><span class="check">✓</span><div><strong>Información científica confiable y actualizada.</strong><p class="muted">Contenido basado en fuentes de salud y educación reconocidas.</p></div></div>
+      <div class="feature"><span class="check">✓</span><div><strong>Explicaciones claras.</strong><p class="muted">Lenguaje sencillo sobre los efectos químicos y sus posibles riesgos.</p></div></div>
+      <div class="feature"><span class="check">✓</span><div><strong>Mitos vs. realidad.</strong><p class="muted">Ayuda a diferenciar rumores de información respaldada.</p></div></div>
+      <div class="feature"><span class="check">✓</span><div><strong>Recursos interactivos.</strong><p class="muted">Videos, infografías y cuestionarios para aprender.</p></div></div>
+      <div class="feature"><span class="check">✓</span><div><strong>Alertas y consejos de prevención.</strong><p class="muted">Promueve decisiones responsables y el cuidado de la salud.</p></div></div>
+    </div>
+  </section>
+
+  <section class="section" id="funciona">
+    <div class="section-head"><div class="num" style="background:#159b62">4</div><h2>¿Cómo funciona?</h2></div>
+    <div class="steps">
+      <div class="step"><b>1 🌐</b><strong>Ingresa</strong><p>Abre la página web desde tu dispositivo.</p></div>
+      <div class="step"><b>2 🔎</b><strong>Explora</strong><p>Consulta efectos, riesgos, mitos y consejos.</p></div>
+      <div class="step"><b>3 📋</b><strong>Aprende</strong><p>Responde cuestionarios para reforzar lo aprendido.</p></div>
+      <div class="step"><b>4 🔔</b><strong>Comparte</strong><p>Difunde información preventiva y confiable.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="ciencia">
+    <div class="section-head"><div class="num" style="background:#7134c8">5</div><h2>Ciencia, prevención y datos de nuestra realidad</h2></div>
+    <h3>Reacciones e interacciones químicas de las sustancias psicoactivas</h3>
+    <p>Las sustancias psicoactivas pueden actuar sobre el sistema nervioso y modificar la comunicación entre las neuronas. También pueden afectar otros órganos. Estos son algunos ejemplos de cómo interactúan con nuestro organismo:</p>
+    <div class="chem">
+      <div class="card"><div class="icon">🍺</div><h3>Alcohol</h3><p>El cuerpo transforma el alcohol (etanol) principalmente en el hígado. Primero se convierte en acetaldehído y luego en acetato. El acetaldehído puede ser dañino para las células.</p></div>
+      <div class="card"><div class="icon">🚬</div><h3>Nicotina</h3><p>Se une a los receptores nicotínicos de acetilcolina del sistema nervioso y puede cambiar la liberación de sustancias que permiten la comunicación entre neuronas.</p></div>
+      <div class="card"><div class="icon">🍃</div><h3>THC</h3><p>Interactúa con los receptores cannabinoides del cerebro y puede alterar la memoria, la atención, la coordinación y la percepción.</p></div>
+      <div class="card"><div class="icon">⚗️</div><h3>Cocaína</h3><p>Bloquea transportadores que participan en la recaptación de neurotransmisores como la dopamina. Así modifica la comunicación entre las neuronas.</p></div>
+    </div>
+    <div class="note"><strong>Para tener en cuenta:</strong> conocer cómo actúan estas sustancias nos ayuda a comprender sus riesgos. Esta información tiene un propósito educativo y preventivo.</div>
+
+    <h3 style="margin-top:24px">¿Qué nos dicen los estudios sobre los escolares?</h3>
+    <div class="card">
+      <p>El <strong>Estudio Nacional sobre Consumo de Drogas en Estudiantes de Secundaria 2024</strong>, impulsado por DEVIDA y el Ministerio de Educación, encuestó a <strong>45 345 estudiantes de 402 colegios públicos y privados</strong>. El estudio busca conocer los patrones de consumo y los factores que pueden aumentar o reducir los riesgos.</p>
+      <p>Además, reportes del Observatorio Nacional de Prospectiva del CEPLAN indican que la prevalencia anual de consumo de drogas ilegales en escolares de secundaria de zonas urbanas pasó de <strong>4,6 % en 2017 a 5,4 % en 2024</strong>.</p>
+    </div>
+
+    <h3 style="margin-top:24px">Principales hallazgos en escolares de Lambayeque (DEVIDA)</h3>
+    <div class="grid">
+      <div class="card"><div class="icon">📊</div><h3>Consumo de drogas ilegales</h3><p>El <strong>4,9 %</strong> de los estudiantes encuestados reportó haber consumido alguna droga ilegal durante el último año.</p></div>
+      <div class="card"><div class="icon">🌿</div><h3>Marihuana</h3><p>La prevalencia fue de <strong>3,1 %</strong>. La edad promedio de inicio fue de <strong>13 años</strong> y un <strong>12,4 %</strong> de escolares indicó que había recibido ofrecimientos.</p></div>
+      <div class="card"><div class="icon">📌</div><h3>Otras sustancias reportadas</h3><p>El estudio también reportó cifras de <strong>5 % para Lean / Purple Drank</strong> y <strong>1,6 % para Tucibí o “cocaína rosa”</strong>.</p></div>
+      <div class="card"><div class="icon">🏫</div><h3>Exposición en el entorno</h3><p>El <strong>18,8 %</strong> observó intercambio de drogas dentro de su colegio, el <strong>16 %</strong> en los alrededores y el <strong>25 %</strong> señaló que recibió ofrecimientos en su barrio.</p></div>
+      <div class="card"><div class="icon">🤝</div><h3>Acceso a atención</h3><p>El <strong>10,5 %</strong> consideró que necesitaba tratamiento, pero solo el <strong>7,5 %</strong> recibió atención especializada.</p></div>
+    </div>
+    <div class="note"><strong>¿Por qué debemos conocer estos datos?</strong> Porque nos permiten reconocer que la prevención también es necesaria en nuestra región. Informarnos, pedir orientación a personas adultas de confianza y compartir información responsable puede ayudar a proteger a nuestra comunidad.</div>
+    <p class="muted" style="font-size:.9rem">Fuentes para consultar: <a href="https://www.gob.pe/institucion/devida/noticias/1277318-lambayeque-uno-de-cada-cinco-escolares-ha-estado-expuesto-a-drogas-en-su-entorno-educativo-segun-estudio-de-devida" target="_blank" rel="noopener">DEVIDA: estudio sobre escolares de Lambayeque</a> · <a href="https://www.gob.pe/institucion/regionlambayeque/noticias/1397705-lambayeque-fortalece-acciones-preventivas-tras-alerta-sobre-exposicion-de-escolares-a-drogas" target="_blank" rel="noopener">Gobierno Regional de Lambayeque: acciones preventivas</a> · <a href="https://observatorio.ceplan.gob.pe/ficha/t12" target="_blank" rel="noopener">CEPLAN: Observatorio Nacional de Prospectiva</a>.</p>
+  </section>
+
+  <section class="section impact" id="impacto">
+    <div class="section-head"><div class="num" style="background:#159b62">6</div><h2>Impacto en la sociedad</h2></div>
+    <div class="grid">
+      <div class="feature"><span class="check">✓</span><div><strong>Reduce la desinformación.</strong><p>Ayuda a reconocer información confiable en redes y colegios.</p></div></div>
+      <div class="feature"><span class="check">✓</span><div><strong>Promueve la prevención.</strong><p>Refuerza el conocimiento de los riesgos y el cuidado personal.</p></div></div>
+      <div class="feature"><span class="check">✓</span><div><strong>Favorece el bienestar.</strong><p>Promueve el cuidado de la salud física y mental.</p></div></div>
+      <div class="feature"><span class="check">✓</span><div><strong>Construye una comunidad informada.</strong><p>Invita a compartir información responsable con familiares y compañeros.</p></div></div>
+    </div>
+  </section>
+
+  <section class="section" id="importancia">
+    <div class="section-head"><div class="num" style="background:#7134c8">7</div><h2>¿Por qué es importante?</h2></div>
+    <p>Las sustancias psicoactivas pueden afectar el funcionamiento del cerebro y otros órganos. Sus riesgos pueden incluir:</p>
+    <div class="grid">
+      <div class="card"><div class="icon">🧠</div><strong>Dependencia</strong><p>Algunas sustancias pueden generar trastornos por consumo y dependencia.</p></div>
+      <div class="card"><div class="icon">📖</div><strong>Dificultades de memoria y concentración</strong><p>Pueden interferir con el aprendizaje y la atención.</p></div>
+      <div class="card"><div class="icon">❤️</div><strong>Problemas de salud</strong><p>Según la sustancia, pueden verse afectados el corazón, el hígado y otros órganos.</p></div>
+      <div class="card"><div class="icon">💬</div><strong>Bienestar emocional</strong><p>El consumo puede relacionarse con problemas emocionales y de salud mental.</p></div>
+    </div>
+    <div class="callout"><h2>Con InfoSafe, tomas decisiones responsables</h2><p>Con ciencia y educación, puedes informarte y cuidar tu futuro.</p></div>
+  </section>
+
+  <section class="section" id="beneficios">
+    <div class="section-head"><div class="num">8</div><h2>Beneficios y conclusión</h2></div>
+    <div class="benefits">
+      <div class="benefit">✅ Acceso a información verificada.</div>
+      <div class="benefit">✅ Aprendes sobre los efectos químicos.</div>
+      <div class="benefit">✅ Tomas decisiones responsables.</div>
+      <div class="benefit">✅ Previenes riesgos y problemas de salud.</div>
+    </div>
+    <div class="card" style="margin-top:17px;background:#fff8dc;border-color:#ffe18a">
+      <h3>💡 Conclusión</h3>
+      <p>Con este proyecto quiero ayudar a que los adolescentes conozcan mejor los efectos de las sustancias psicoactivas y no se dejen llevar por información falsa. Creo que InfoSafe es una propuesta útil, porque nos permite aprender de manera sencilla y tomar decisiones responsables. Con ciencia y educación podemos construir una comunidad más informada y saludable.</p>
+    </div>
+  </section>
+
+  <section class="section quiz" id="quiz">
+    <div class="section-head"><div class="num" style="background:#7134c8">?</div><h2>Cuestionario interactivo InfoSafe</h2></div>
+    <p>¡Pon a prueba lo que aprendiste! Lee cada pregunta, marca una respuesta y al final comprueba tu resultado.</p>
+    <div class="card" style="background:white;margin:12px 0">
+      <p><strong>1. ¿Cuál es el objetivo principal de InfoSafe?</strong></p>
+      <label><input type="radio" name="q1" value="a"> Promover el consumo de sustancias.</label><br>
+      <label><input type="radio" name="q1" value="b"> Prevenir la desinformación con información científica y educativa.</label><br>
+      <label><input type="radio" name="q1" value="c"> Compartir rumores de internet.</label>
+    </div>
+    <div class="card" style="background:white;margin:12px 0">
+      <p><strong>2. ¿Dónde pueden encontrar los adolescentes información falsa o incompleta?</strong></p>
+      <label><input type="radio" name="q2" value="a"> Solamente en los libros escolares.</label><br>
+      <label><input type="radio" name="q2" value="b"> En redes sociales, entre amigos o en internet.</label><br>
+      <label><input type="radio" name="q2" value="c"> Únicamente en los centros de salud.</label>
+    </div>
+    <div class="card" style="background:white;margin:12px 0">
+      <p><strong>3. ¿Qué ocurre con el alcohol (etanol) cuando el cuerpo lo metaboliza?</strong></p>
+      <label><input type="radio" name="q3" value="a"> Primero se transforma en acetaldehído y luego en acetato.</label><br>
+      <label><input type="radio" name="q3" value="b"> Se convierte directamente en oxígeno.</label><br>
+      <label><input type="radio" name="q3" value="c"> No experimenta ningún cambio.</label>
+    </div>
+    <div class="card" style="background:white;margin:12px 0">
+      <p><strong>4. ¿Con qué receptores del sistema nervioso interactúa la nicotina?</strong></p>
+      <label><input type="radio" name="q4" value="a"> Receptores de insulina.</label><br>
+      <label><input type="radio" name="q4" value="b"> Receptores nicotínicos de acetilcolina.</label><br>
+      <label><input type="radio" name="q4" value="c"> Receptores de la visión.</label>
+    </div>
+    <div class="card" style="background:white;margin:12px 0">
+      <p><strong>5. Según el estudio nacional de DEVIDA y el Ministerio de Educación 2024, ¿cuántos estudiantes fueron encuestados?</strong></p>
+      <label><input type="radio" name="q5" value="a"> 4 500 estudiantes.</label><br>
+      <label><input type="radio" name="q5" value="b"> 402 estudiantes.</label><br>
+      <label><input type="radio" name="q5" value="c"> 45 345 estudiantes.</label>
+    </div>
+    <div class="card" style="background:white;margin:12px 0">
+      <p><strong>6. ¿Qué porcentaje de escolares de Lambayeque reportó consumo de alguna droga ilegal durante el último año?</strong></p>
+      <label><input type="radio" name="q6" value="a"> 4,9 %.</label><br>
+      <label><input type="radio" name="q6" value="b"> 21,4 %.</label><br>
+      <label><input type="radio" name="q6" value="c"> 25 %.</label>
+    </div>
+    <div class="card" style="background:white;margin:12px 0">
+      <p><strong>7. ¿Qué puede afectar el THC?</strong></p>
+      <label><input type="radio" name="q7" value="a"> Solamente el crecimiento del cabello.</label><br>
+      <label><input type="radio" name="q7" value="b"> La memoria, la atención, la coordinación y la percepción.</label><br>
+      <label><input type="radio" name="q7" value="c"> Únicamente la audición.</label>
+    </div>
+    <div class="card" style="background:white;margin:12px 0">
+      <p><strong>8. ¿Qué debemos hacer si encontramos información dudosa sobre sustancias psicoactivas?</strong></p>
+      <label><input type="radio" name="q8" value="a"> Compartirla inmediatamente.</label><br>
+      <label><input type="radio" name="q8" value="b"> Creerla sin revisarla.</label><br>
+      <label><input type="radio" name="q8" value="c"> Verificarla en fuentes confiables y pedir orientación.</label>
+    </div>
+    <button onclick="checkAnswer()">Comprobar mis respuestas</button>
+    <button onclick="resetQuiz()" style="background:#526783;margin-left:6px">Volver a intentar</button>
+    <div id="feedback" aria-live="polite"></div>
+  </section>
+  <p style="text-align:center"><a class="topbtn" href="#inicio" style="display:inline-block;text-decoration:none">↑ Volver al inicio</a></p>
+</main>
+<footer><strong>InfoSafe</strong> · Infórmate. Decide mejor.<br><small>Un proyecto creado para aprender, informarnos y tomar mejores decisiones.</small></footer>
+<script>
+function checkAnswer(){
+ const answers={q1:"b",q2:"b",q3:"a",q4:"b",q5:"c",q6:"a",q7:"b",q8:"c"};
+ let score=0, unanswered=0;
+ for(const [question,correct] of Object.entries(answers)){
+   const selected=document.querySelector('input[name="'+question+'"]:checked');
+   if(!selected){unanswered++;} else if(selected.value===correct){score++;}
+ }
+ const feedback=document.getElementById('feedback');
+ if(unanswered>0){
+   feedback.textContent="Te falta(n) responder "+unanswered+" pregunta(s). Revisa todas antes de comprobar tu resultado.";
+   feedback.style.color="#9a5b00";
+   return;
+ }
+ let message="Obtuviste "+score+" de 8 respuestas correctas. ";
+ if(score===8){message+="¡Excelente! Conoces muy bien el propósito de InfoSafe.";}
+ else if(score>=6){message+="¡Muy bien! Sigue aprendiendo y compartiendo información confiable.";}
+ else if(score>=4){message+="¡Vas avanzando! Repasa las secciones y vuelve a intentarlo.";}
+ else{message+="Te recomendamos revisar la página y realizar nuevamente el cuestionario.";}
+ feedback.textContent=message;
+ feedback.style.color=score>=6?"#087b4c":"#a05a00";
+}
+function resetQuiz(){
+ document.querySelectorAll('#quiz input[type="radio"]').forEach(input=>input.checked=false);
+ const feedback=document.getElementById('feedback');
+ feedback.textContent="";
+}
+</script>
+</body>
+</html>
